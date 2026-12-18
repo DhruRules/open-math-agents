@@ -1,0 +1,22 @@
+{
+  "id": "oeis-a389150",
+  "title": "Finiteness and twin-prime midpoints of OEIS A389150",
+  "statement": "Let $S$ be the set of positive integers $n$ that are not prime and satisfy $\\gcd(d^2-1,n)>1$ for every positive divisor $d$ of $n$ with $d$ strictly less than $n$. Here $1$ is included because it has no such divisors. Let $T=\\{n\\in S: n-1\\text{ and }n+1\\text{ are both prime}\\}$. Are $S$ and $T$ finite? Determine both sets explicitly.",
+  "why_open": "Juri-Stepan Gerasimov posed both finiteness questions in OEIS A389150 on September 25, 2025. He listed eleven terms and identified four twin-prime midpoints among them. Robert Israel proved squarefreeness and divisibility by six for the composite terms and showed that a twelfth term, if it exists, exceeds $10^9$. On November 27, 2026, Dhruvik Patel, with OpenAI Codex, released a manuscript and Lean formalization proving that the eleven listed terms and the four listed twin-prime midpoints are exhaustive. This proposal follows the maintainer's direction in issue #12376 and asks Left to Solve to index the original questions for review of the existing proof.",
+  "references": [
+    "https://oeis.org/A389150",
+    "https://oeis.org/A014574",
+    "https://aixiv.online/abs/2611.03169",
+    "https://github.com/DhruRules/oeis-a389150/blob/0dcab5ed22c2e3b4f35c9b4ddfc3832ed9c3911b/A389150.lean",
+    "https://github.com/lefttosolve2/open-math-agents/issues/12376"
+  ],
+  "fields": [
+    "Number Theory",
+    "Sequences & Series"
+  ],
+  "authors": [
+    "Juri-Stepan Gerasimov"
+  ],
+  "year": 2025,
+  "proposer": "DhruRules"
+}
